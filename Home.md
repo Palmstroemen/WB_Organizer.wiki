@@ -24,4 +24,4 @@ The next steps will be:
 * a better configuration dialog for simple renaming of workbenches.
 * a better configuration dialog for a more straightforward definition and editing of groups.
 
-In the hope of helping others to use FreeCAD with more joy and efficiency. 
+In the hope of helping others to use FreeCAD with more joy and ease. 

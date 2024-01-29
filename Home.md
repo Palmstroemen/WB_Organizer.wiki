@@ -1,4 +1,4 @@
-Welcome to the WB_Organizer wiki!
+# Welcome to the WB_Organizer wiki!
 
 Workbench Organizer was created by me as I was tired of searching and scrolling always for my workbenches in FreeCAD.
 By grouping my workbenches into meaningful groups we now can break down the long list into shorter lists.

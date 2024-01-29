@@ -18,7 +18,7 @@ The MVP has been released Feb. 2024.
 
 # Roadmap
 The next steps will be:
-*) a better configuration dialog for simple renaming of workbenches.
-*) a better configuration dialog for a more straightforward definition and editing of groups.
+* a better configuration dialog for simple renaming of workbenches.
+* a better configuration dialog for a more straightforward definition and editing of groups.
 
 In the hope of helping others so that they can use FreeCAD with more joy and efficiency. 

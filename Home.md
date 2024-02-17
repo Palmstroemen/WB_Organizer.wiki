@@ -15,6 +15,8 @@ You can define and name as many groups as you like.
 You can assign a workbench to multiple groups so it's always right at your hand.
 You can rename workbenches as you might not know after a while what a workbench like 'Dodo' can be useful for.
 
+For an introduction to the WBO read [ReadMe.md](https://github.com/Palmstroemen/WB_Organizer/blob/main/README.md)
+
 I was lucky to find the wonderful TabBar Workbench by Triplus to use as a starting point for my work, which was kind of abandoned for a while in 2024.
 When I made some radical changes to this workbench, I decided to give it a new name to describe better what my new workbench organizer is meant for.
 

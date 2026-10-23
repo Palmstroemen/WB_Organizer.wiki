@@ -27,6 +27,7 @@ Done in October 2026:
 * a configuration dialog to create, rename, sort and delete groups and to drag workbenches into them.
 * renaming workbenches (and the 'All' group) by double-click in the configuration dialog.
 * choosing the workbenches that appear directly in the groups dropdown.
+* dragging the length of the free floating WBO with a handle at its right end.
 * support for FreeCAD builds with Qt6.
 * your groups and names are now stored outside of the addon folder, so updates of the WBO won't touch them.
 

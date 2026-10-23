@@ -26,12 +26,9 @@ The MVP has been released Feb. 2024.
 Done in October 2026:
 * a configuration dialog to create, rename, sort and delete groups and to drag workbenches into them.
 * renaming workbenches (and the 'All' group) by double-click in the configuration dialog.
+* choosing the workbenches that appear directly in the groups dropdown.
 * support for FreeCAD builds with Qt6.
 * your groups and names are now stored outside of the addon folder, so updates of the WBO won't touch them.
-
-The next steps will be:
-* sorting workbenches by dragging them directly in the tabbar.
-* choosing the workbenches for the groups dropdown in the configuration dialog.
 
 For how to use the configuration dialog, see the [ReadMe.md](https://github.com/Palmstroemen/WB_Organizer/blob/main/README.md#preferences-dialog).
 
